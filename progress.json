@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:04:48.351Z",
+  "generated_at": "2026-12-13T10:07:26.238Z",
   "items": {
     "math:30": {
       "kind": "math",
@@ -33,6 +33,17 @@
       "path": "math/0005-gradient-descent-updates",
       "first_solved_at": "2026-12-13T10:04:49.655Z",
       "last_pushed_at": "2026-12-13T10:04:49.655Z"
+    },
+    "math:18": {
+      "kind": "math",
+      "id": "18",
+      "title": "Descriptive Statistics",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/18",
+      "path": "math/0018-descriptive-statistics",
+      "first_solved_at": "2026-12-13T10:07:27.659Z",
+      "last_pushed_at": "2026-12-13T10:07:27.659Z"
     }
   }
 }
